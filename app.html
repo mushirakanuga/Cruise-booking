@@ -1,0 +1,50 @@
+<header class="site-header">
+  <div class="header-content">
+    <!-- Cruise image -->
+    <img
+      src="https://net3000cdn.blob.core.windows.net/images/cruise-dark.jpeg"
+      alt="Cruise Ship"
+      class="cruise-image"
+    >
+
+    <!-- Navigation bar -->
+    <nav class="nav-bar">
+      <a
+        routerLink="/about"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+      >
+        Home
+      </a>
+
+      <a
+        routerLink="/cruise"
+        routerLinkActive="active"
+      >
+        Destination
+      </a>
+
+      <a
+        routerLink="/contact"
+        routerLinkActive="active"
+      >
+        Offers
+      </a>
+
+      <a
+        routerLink="/login"
+        routerLinkActive="active"
+      >
+        Login
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="main-content">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="site-footer">
+  <p>© {{ currentYear }} Cruise Website</p>
+</footer>

@@ -1,0 +1,129 @@
+/* HERO SECTION */
+.offer-hero {
+  background-image: url("https://curlytales.com/wp-content/uploads/2026/01/Hyderabad-cruise-scam-800x450.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 80px;
+  color: white;
+  position: relative;
+}
+
+/* Overlay */
+.offer-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 450px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin: 10px 0 20px;
+}
+
+/* BUTTON */
+.btn-link {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #a73abf, #ff6f61);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* SECTIONS */
+.offer-section {
+  padding: 60px 80px;
+}
+
+.light-bg {
+  background-color: #fff2f4;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* CARD LAYOUT */
+.card-row {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.offer-card {
+  width: 48%;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ CLEAR IMAGE – NO BLUR, NO FADE */
+.offer-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;     /* 🔥 keeps image clear */
+  background-color: #000;  /* fills empty space */
+  opacity: 1;
+  filter: none;
+}
+
+/* CARD CONTENT */
+.card-info {
+  padding: 20px;
+}
+
+.card-info h3 {
+  margin-bottom: 8px;
+}
+
+.card-info p {
+  color: #555;
+}
+
+.card-info button {
+  margin-top: 15px;
+  padding: 10px 22px;
+  background: linear-gradient(90deg, #a73abf, #ff6f61);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .offer-hero {
+    justify-content: center;
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .offer-card {
+    width: 100%;
+  }
+
+  .offer-section {
+    padding: 40px 20px;
+  }
+}

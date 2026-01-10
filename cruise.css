@@ -1,0 +1,86 @@
+.cruise-list {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.cruise-card {
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.cruise-img {
+  width: 300px;
+  object-fit: cover;
+}
+
+.cruise-info {
+  flex: 2;
+  padding: 20px;
+}
+
+.cruise-info h3 {
+  margin: 0;
+  color: #222;
+}
+
+.ship {
+  display: inline-block;
+  margin: 10px 0;
+  color: #c2185b;
+  font-weight: bold;
+}
+
+.ports {
+  color: #555;
+}
+
+.offers {
+  list-style: none;
+  padding: 0;
+}
+
+.offers li {
+  color: green;
+  font-size: 14px;
+}
+
+.cruise-price {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  border-left: 1px solid #eee;
+}
+
+.from {
+  font-size: 13px;
+  color: #777;
+}
+
+.cruise-price h2 {
+  color: #000;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.book {
+  background: #c2185b;
+  color: white;
+}
+
+.itinerary {
+  background: white;
+  border: 1px solid #c2185b;
+  color: #c2185b;
+}

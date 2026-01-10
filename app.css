@@ -1,0 +1,82 @@
+.site-header {
+  display: flex;
+  justify-content: space-between; /* space between image and nav */
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #004080; /* navy blue for cruise theme */
+  color: white;
+}
+
+.header-content {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cruise-image {
+  height: 60px; /* adjust size */
+  width: auto;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-bar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-bar a.active {
+  border-bottom: 2px solid yellow; /* highlight active link */
+}
+.nav-bar {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+}
+
+/* Main button */
+.dropbtn {
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Dropdown menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 30px;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  z-index: 10;
+}
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  padding: 10px 15px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}

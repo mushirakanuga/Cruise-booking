@@ -1,0 +1,50 @@
+<section class="checkin-container">
+
+  <div class="back">
+    ← Check-in
+  </div>
+
+  <div class="checkin-content">
+
+    <!-- LEFT FORM -->
+    <div class="checkin-form">
+
+      <input
+        type="text"
+        placeholder="Booking Id"
+        [value]="bookingId()"
+        (input)="bookingId.set($any($event.target).value)"
+      />
+
+      <input
+        type="text"
+        placeholder="First Name"
+        [value]="firstName()"
+        (input)="firstName.set($any($event.target).value)"
+      />
+
+      <button (click)="checkIn()">Check-In</button>
+
+    </div>
+
+    <!-- RIGHT NOTES -->
+    <div class="checkin-notes">
+      <h3>Important Notes</h3>
+      <ul>
+        <li>
+          Web Check In is mandatory for all the guest as per the regulatory
+          compliance by the Government of India.
+        </li>
+        <li>
+          Pregnant women are only allowed to sail if pregnant for
+          24 completed weeks or less at the time of cruise disembarkation.
+        </li>
+        <li>
+          The infant must have an ID with a photo, also authorization of either
+          parent if travelling with only one parent.
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</section>

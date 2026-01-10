@@ -1,0 +1,15 @@
+* { box-sizing: border-box; font-family: "Segoe UI", sans-serif; }
+ body { margin: 0;
+     background: url("https://static.vecteezy.com/system/resources/thumbnails/038/520/175/small_2x/aerial-view-of-the-cruise-ship-in-harbor-at-sunset-stock-aerial-view-of-luxury-large-cruise-ship-in-port-video.jpg") no-repeat center/cover; min-height: 100vh; } 
+ .auth-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.5); }
+  .auth-box { background: white; width: 380px; padding: 35px; border-radius: 16px; text-align: center; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); } 
+  .auth-box h2 { margin-bottom: 5px; } 
+  .subtitle { font-size: 14px; color: #666; margin-bottom: 25px; } 
+  /* Tabs */ .tab-buttons { display: flex; margin-bottom: 20px; } 
+  .tab-buttons button { flex: 1; padding: 10px; border: none; cursor: pointer; background: #eee; font-weight: 600; border-radius: 8px 8px 0 0; }
+   .tab-buttons button.active { background: linear-gradient(90deg, #a73abf, #ff6f61); color: white; } /* Forms */
+    .auth-form { display: flex; flex-direction: column; gap: 15px; } 
+    .auth-form input { padding: 12px; border-radius: 8px; border: 1px solid #ccc; font-size: 14px; }
+     .auth-form button { margin-top: 10px; padding: 12px; border: none; border-radius: 25px; background: linear-gradient(90deg, #a73abf, #ff6f61); color: white; font-size: 15px; cursor: pointer; }
+      .form-footer { font-size: 13px; color: #777; cursor: pointer; } /* Responsive */ @media (max-width: 480px) {
+         .auth-box { width: 90%; } }

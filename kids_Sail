@@ -1,0 +1,15 @@
+<div class="offer-card">
+  <img src="assets/offer2.jpg">
+  <div class="card-info">
+    <h3>2nd Guest Free</h3>
+    <button routerLink="/second-guest-free">View Details</button>
+  </div>
+</div>
+
+<div class="offer-card">
+  <img src="assets/offer2.jpg">
+  <div class="card-info">
+    <h3>Flat 25% Off</h3>
+    <button routerLink="/flat-25-off">View Details</button>
+  </div>
+</div>

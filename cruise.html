@@ -1,0 +1,37 @@
+  <section class="cruise-list">
+
+    @for (cruise of cruises; track $index) {
+      <div class="cruise-card">
+
+        <img [src]="cruise.image" class="cruise-img" />
+
+        <div class="cruise-info">
+          <h3>{{ cruise.title }} ({{ cruise.duration }})</h3>
+
+          <span class="ship">{{ cruise.ship }}</span>
+
+          <p class="ports">
+            <strong>Visiting Ports:</strong><br>
+            {{ cruise.ports }}
+          </p>
+
+          <ul class="offers">
+            @for (offer of cruise.offers; track $index) {
+              <li>✔ {{ offer }}</li>
+            }
+          </ul>
+        </div>
+
+        <div class="cruise-price">
+          <p class="from">Starting From</p>
+          <h2>₹{{ cruise.price | number }}</h2>
+          <button class="btn book">BOOK NOW</button>
+          <button class="btn itinerary">VIEW ITINERARY</button>
+        </div>
+
+      </div>
+      
+    }
+    
+
+  </section>
